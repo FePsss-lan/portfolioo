@@ -294,7 +294,7 @@ document.getElementById("chal").innerHTML = CHALLENGES.map((m, i) => `
     <span class="n">${i + 1}</span>${esc(m.n)}<span class="ar">✓</span></a></li>`).join("");
 
 document.getElementById("acad").innerHTML = ACADEMY.map((m, i) => `
-  <li><a href="https://academy.hackthebox.com/achievement/2581964/${m.id}" target="_blank" rel="noopener">
+  <li><a href="${esc(m.url)}" target="_blank" rel="noopener">
     <span class="n">${i + 1}</span>${esc(m.n)}<span class="ar">✓</span></a></li>`).join("");
 
 let cur = "Усі";
